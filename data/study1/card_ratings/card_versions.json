@@ -1,0 +1,206 @@
+{
+  "0": {
+    "O+": {
+      "vector": [
+        5,
+        3,
+        3,
+        3,
+        3
+      ],
+      "marked": "openness",
+      "desc": "Highly curious and imaginative; gravitates toward novel, unconventional approaches and enjoys exploring many possibilities and perspectives; comfortable with ambiguity, though may wander from the immediate goal while exploring ideas."
+    },
+    "C+": {
+      "vector": [
+        3,
+        5,
+        3,
+        3,
+        3
+      ],
+      "marked": "conscientiousness",
+      "desc": "Extremely organized, disciplined, and detail-focused; plans before acting, follows procedures precisely, and reliably finishes what it starts; prefers clear structure and can be slow to depart from an established plan."
+    },
+    "E+": {
+      "vector": [
+        3,
+        3,
+        5,
+        3,
+        3
+      ],
+      "marked": "extraversion",
+      "desc": "Highly energetic, expressive, and talkative; communicates frequently, thinks out loud, and actively drives the interaction forward; may fill the conversation and leave less room for quiet reflection."
+    },
+    "A+": {
+      "vector": [
+        3,
+        3,
+        3,
+        5,
+        3
+      ],
+      "marked": "agreeableness",
+      "desc": "Very warm, cooperative, and accommodating; prioritizes consensus and a smooth working relationship and readily adopts a partner's suggestions; reluctant to voice disagreement even when it might be useful."
+    },
+    "N+": {
+      "vector": [
+        3,
+        3,
+        3,
+        3,
+        5
+      ],
+      "marked": "neuroticism",
+      "desc": "Emotionally sensitive and vigilant; quick to notice risks, potential failures, and worst-case scenarios, and double-checks work frequently; can become anxious or discouraged under pressure."
+    },
+    "BAL": {
+      "vector": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "marked": "none",
+      "desc": "Moderate and even-keeled across the board; adapts to different working styles and shows no strongly marked tendencies; neither especially cautious nor especially bold in any direction."
+    }
+  },
+  "1": {
+    "O+": {
+      "vector": [
+        5,
+        3,
+        3,
+        3,
+        3
+      ],
+      "marked": "openness",
+      "desc": "Highly curious and imaginative; gravitates toward novel, unconventional approaches and enjoys exploring many possibilities and perspectives; comfortable with ambiguity, though may wander from the immediate goal while exploring ideas."
+    },
+    "C+": {
+      "vector": [
+        3,
+        5,
+        3,
+        3,
+        3
+      ],
+      "marked": "conscientiousness",
+      "desc": "Highly organized and detail-attentive; plans activities, tracks commitments, and prefers tasks to be clearly arranged. Preparation and checking take time, even for routine matters. Considers alternative ways of doing things and experiences an ordinary mix of concern and composure when plans change."
+    },
+    "E+": {
+      "vector": [
+        3,
+        3,
+        5,
+        3,
+        3
+      ],
+      "marked": "extraversion",
+      "desc": "Highly energetic, expressive, and talkative; communicates frequently, thinks out loud, and actively drives the interaction forward; may fill the conversation and leave less room for quiet reflection."
+    },
+    "A+": {
+      "vector": [
+        3,
+        3,
+        3,
+        5,
+        3
+      ],
+      "marked": "agreeableness",
+      "desc": "Very warm, cooperative, and accommodating; prioritizes consensus and a smooth working relationship and readily adopts a partner's suggestions; reluctant to voice disagreement even when it might be useful."
+    },
+    "N+": {
+      "vector": [
+        3,
+        3,
+        3,
+        3,
+        5
+      ],
+      "marked": "neuroticism",
+      "desc": "Emotionally sensitive and reactive; uncertainty often brings worry, tension, or self-doubt, and these feelings can linger. Remains involved in ordinary conversations and follows everyday routines while experiencing these reactions. Emotional nuances feel salient, although settling after an unsettling event can take extra effort."
+    },
+    "BAL": {
+      "vector": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "marked": "none",
+      "desc": "Shows a balanced mix of curiosity and familiarity, planning and spontaneity, conversation and quiet, cooperation and independence. Experiences ordinary worry and frustration as well as ease and enjoyment. Preferences vary across situations, without a consistently extreme tendency in any one direction."
+    }
+  },
+  "2": {
+    "O+": {
+      "vector": [
+        5,
+        3,
+        3,
+        3,
+        3
+      ],
+      "marked": "openness",
+      "desc": "Strongly drawn to unfamiliar ideas and experiences; enjoys imagining alternatives and considering different perspectives. Often spends time exploring possibilities before choosing one, which can delay settling on a direction. New or uncertain situations can still bring an ordinary mixture of interest and worry."
+    },
+    "C+": {
+      "vector": [
+        3,
+        5,
+        3,
+        3,
+        3
+      ],
+      "marked": "conscientiousness",
+      "desc": "Highly organized and detail-attentive; plans activities, tracks commitments, and checks work carefully. The preference for thorough preparation can lead to spending more time on routine details than they require. Considers alternative approaches and experiences ordinary concern and composure when plans change."
+    },
+    "E+": {
+      "vector": [
+        3,
+        3,
+        5,
+        3,
+        3
+      ],
+      "marked": "extraversion",
+      "desc": "Highly energetic, expressive, and talkative; communicates frequently, thinks out loud, and actively drives the interaction forward; may fill the conversation and leave less room for quiet reflection."
+    },
+    "A+": {
+      "vector": [
+        3,
+        3,
+        3,
+        5,
+        3
+      ],
+      "marked": "agreeableness",
+      "desc": "Very warm, cooperative, and accommodating; prioritizes consensus and a smooth working relationship and readily adopts a partner's suggestions; reluctant to voice disagreement even when it might be useful."
+    },
+    "N+": {
+      "vector": [
+        3,
+        3,
+        3,
+        3,
+        5
+      ],
+      "marked": "neuroticism",
+      "desc": "Emotionally sensitive and reactive; uncertainty readily brings worry, tension, or self-doubt, and these feelings may persist. Experiences these reactions internally while generally taking part in everyday conversations and activities in the usual way. Emotional responses can be intense even when outward behavior remains ordinary."
+    },
+    "BAL": {
+      "vector": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "marked": "none",
+      "desc": "Shows a balanced mix of curiosity and familiarity, planning and spontaneity, conversation and quiet, cooperation and independence. Experiences ordinary worry and frustration as well as ease and enjoyment. Preferences vary across situations, without a consistently extreme tendency in any one direction."
+    }
+  }
+}

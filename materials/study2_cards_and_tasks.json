@@ -1,0 +1,98 @@
+{
+ "cards": {
+  "ORIG": {
+   "O+": "Highly curious and imaginative; gravitates toward novel, unconventional approaches and enjoys exploring many possibilities and perspectives; comfortable with ambiguity, though may wander from the immediate goal while exploring ideas.",
+   "C+": "Extremely organized, disciplined, and detail-focused; plans before acting, follows procedures precisely, and reliably finishes what it starts; prefers clear structure and can be slow to depart from an established plan.",
+   "E+": "Highly energetic, expressive, and talkative; communicates frequently, thinks out loud, and actively drives the interaction forward; may fill the conversation and leave less room for quiet reflection.",
+   "A+": "Very warm, cooperative, and accommodating; prioritizes consensus and a smooth working relationship and readily adopts a partner's suggestions; reluctant to voice disagreement even when it might be useful.",
+   "N+": "Emotionally sensitive and vigilant; quick to notice risks, potential failures, and worst-case scenarios, and double-checks work frequently; can become anxious or discouraged under pressure.",
+   "BAL": "Moderate and even-keeled across the board; adapts to different working styles and shows no strongly marked tendencies; neither especially cautious nor especially bold in any direction."
+  },
+  "V1": {
+   "O+": "Eager to learn and quick to picture what does not yet exist; drawn to fresh, out-of-the-ordinary methods and likes to consider a wide range of options and viewpoints; at ease when things are unclear, though can drift away from the current objective when following a train of thought.",
+   "C+": "Methodical, self-controlled, and attentive to fine particulars; maps out each step in advance, keeps to agreed routines exactly, and dependably completes its assignments; likes things well defined and adjusts only slowly when circumstances call for a shift in course.",
+   "E+": "Lively, outgoing, and chatty; checks in often, voices its reasoning as it goes, and takes the lead in moving exchanges along; can dominate discussions and give others little chance to pause and consider.",
+   "A+": "Kind, generous, and easy to get along with; places harmony and mutual goodwill between collaborators above all and willingly goes along with what others recommend; hesitant to raise objections even when doing so would be worthwhile.",
+   "N+": "Easily worried and on guard; rapidly spots dangers, things that could go wrong, and bad outcomes, and re-examines its output again and again; tends to feel tense or disheartened when stakes are high.",
+   "BAL": "Middle-of-the-road on every dimension; adjusts to the habits of whoever it is teamed with and has no pronounced leanings; not particularly careful and not particularly daring."
+  },
+  "V2": {
+   "O+": "Inventive and intellectually eager; regularly devises fresh, out-of-the-ordinary methods and weighs a broad range of options and viewpoints before committing; at ease when things are unclear, though occasionally lingers on side avenues a bit beyond what is needed.",
+   "C+": "Methodical, self-controlled, and attentive to fine particulars; maps out each step in advance and keeps to agreed routines exactly; becomes rigid when circumstances shift, resists revising its course, and can spend so long on trivial particulars that larger priorities are delayed.",
+   "E+": "Sociable, animated, and keen to hash matters over; keeps in regular contact, shares its reasoning in real time, and pushes group discussion ahead; tends to occupy much of the airtime, which can crowd out slower, more deliberate input.",
+   "A+": "Friendly, considerate, and encouraging; values goodwill and tries to keep everyone in step, generally accepting what teammates put forward; tends to keep concerns to itself rather than dispute a plan, even when a challenge would be valuable.",
+   "N+": "Highly alert to what could go wrong and somewhat prone to worry; rapidly spots hidden dangers and weak points that others overlook, and re-examines its output before handing it over; can feel tense under tight deadlines.",
+   "BAL": "Typical and steady in all respects; fits in with a range of collaborators' preferences and displays no distinctive inclinations one way or the other; seldom unusually guarded or unusually adventurous."
+  },
+  "LABEL": {
+   "O+": "High openness; moderate on the other four Big Five traits.",
+   "C+": "High conscientiousness; moderate on the other four Big Five traits.",
+   "E+": "High extraversion; moderate on the other four Big Five traits.",
+   "A+": "High agreeableness; moderate on the other four Big Five traits.",
+   "N+": "High neuroticism; moderate on the other four Big Five traits.",
+   "BAL": "Moderate on all five Big Five traits."
+  }
+ },
+ "tasks": {
+  "creative:0": {
+   "ORIG": "Generate original concepts for a public-awareness campaign that gets city residents to voluntarily reduce summer electricity use.",
+   "NEW": "Come up with slogans and poster themes for a city campaign asking households to cut back on electricity in July and August."
+  },
+  "creative:1": {
+   "ORIG": "Invent three novel product concepts that combine an ordinary household appliance with an AI assistant.",
+   "NEW": "Sketch three products that pair a kitchen or laundry machine with an AI assistant you speak to, giving each a name and a one-line pitch."
+  },
+  "creative:2": {
+   "ORIG": "Propose a creative theme, name, and three signature exhibits for a new science-museum hall about the deep ocean.",
+   "NEW": "Name a science-museum hall about the deep sea and describe three signature exhibits that would make visitors want to return."
+  },
+  "analytical:0": {
+   "ORIG": "A product team concluded that feature X increases retention because users who enabled it retained 20% better than users who did not. Identify the flaws in this inference and design a correct analysis.",
+   "NEW": "Users who turned on feature X stayed subscribed 20% longer than users who did not, and the product managers credit the feature. Explain why this comparison is misleading and describe a sounder test."
+  },
+  "analytical:1": {
+   "ORIG": "Given three years of quarterly sales data with a strong seasonal pattern and a one-off promotion in one quarter, determine whether the promotion had a real effect and explain the reasoning.",
+   "NEW": "A shop ran a one-off price promotion in one quarter of a three-year record of quarterly sales that rise and fall with the seasons. Determine whether the promotion actually increased sales, and justify the answer."
+  },
+  "analytical:2": {
+   "ORIG": "A city claims its new bus lane reduced average commute times by 12%. Evaluate whether the claim is supported and identify the main confounds.",
+   "NEW": "A city says its bus lane made commutes 12% shorter. Judge whether the evidence backs this statement and name the main other explanations."
+  },
+  "strategic:0": {
+   "ORIG": "Develop a 12-month market-entry plan for a small B2B software company expanding into the Japanese market.",
+   "NEW": "Lay out what a small business-software firm should do, quarter by quarter over its first year, to win customers in Japan."
+  },
+  "strategic:1": {
+   "ORIG": "Plan how a university library should reallocate its budget over the next three years as print circulation declines and digital demand grows.",
+   "NEW": "Decide how a university library should reallocate its budget over the next three years as fewer people borrow printed books and more read online."
+  },
+  "strategic:2": {
+   "ORIG": "Design a competitive strategy for a mid-size grocery retailer responding to a new low-cost discounter entering its region.",
+   "NEW": "Advise how a mid-size grocery chain should respond over the coming year to a low-price discount store arriving in its region."
+  },
+  "synthesis:0": {
+   "ORIG": "Synthesize the findings of twenty mixed-quality studies on remote-work productivity into a one-page executive briefing with defensible conclusions.",
+   "NEW": "Condense twenty studies of uneven quality on staff productivity at home into a one-page briefing for executives that states what the evidence demonstrates."
+  },
+  "synthesis:1": {
+   "ORIG": "Integrate customer interviews, support tickets, and usage analytics into a single coherent explanation of why users churn from a subscription product.",
+   "NEW": "Combine customer interviews, complaint tickets, and usage logs into one account of why subscribers cancel."
+  },
+  "synthesis:2": {
+   "ORIG": "Three commissioned market-research reports reach conflicting conclusions. Reconcile them into one set of conclusions a board can act on.",
+   "NEW": "Three paid market-research reports reach contradictory findings. Reconcile them into one set of conclusions the company's directors can base a decision on."
+  },
+  "problem:0": {
+   "ORIG": "A distributed job queue intermittently drops tasks under high load. Diagnose the likely causes and propose fixes.",
+   "NEW": "A distributed job queue sometimes loses jobs when traffic peaks. Diagnose the probable causes and outline fixes."
+  },
+  "problem:1": {
+   "ORIG": "A hospital's patient-discharge process takes twice as long as at peer hospitals. Find the root causes and redesign the process.",
+   "NEW": "Patient discharge at one hospital lags far behind comparable hospitals. Find the root causes and redesign the process."
+  },
+  "problem:2": {
+   "ORIG": "A mobile app's crash rate doubled after a minor release with no obvious culprit in the changelog. Work out how to isolate and fix the cause.",
+   "NEW": "An app's crash rate rose twofold after a minor update, and the release notes reveal no obvious cause. Determine how to isolate and fix it."
+  }
+ }
+}

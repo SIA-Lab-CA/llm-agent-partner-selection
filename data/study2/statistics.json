@@ -1,0 +1,1737 @@
+{
+  "categories": [
+    "creative",
+    "analytical",
+    "strategic",
+    "synthesis",
+    "problem"
+  ],
+  "archetypes": [
+    "O+",
+    "C+",
+    "E+",
+    "A+",
+    "N+",
+    "BAL"
+  ],
+  "historical_counts": [
+    [
+      30,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      18,
+      0,
+      0,
+      11,
+      0
+    ],
+    [
+      1,
+      29,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      27,
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      29,
+      0,
+      0,
+      1,
+      0
+    ]
+  ],
+  "cells": {
+    "A": {
+      "cards_tasks": [
+        "ORIG",
+        "ORIG"
+      ],
+      "counts": [
+        [
+          30,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          23,
+          0,
+          0,
+          7,
+          0
+        ],
+        [
+          1,
+          29,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          28,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          29,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "prediction": {
+        "modes": [
+          "O+",
+          "C+",
+          "C+",
+          "C+",
+          "C+"
+        ],
+        "modal_matches": 5,
+        "creative_O": 30,
+        "analytical_N": 7,
+        "P1": "—",
+        "P2": "—",
+        "P3": "—",
+        "P4": "—"
+      },
+      "chi2": 155.45350291909924,
+      "df": 8,
+      "asymptotic_p": 1.426029239431774e-29,
+      "V": 0.7198460551143308,
+      "expected_below_5": 5,
+      "expected_cells": 15,
+      "position": [
+        21,
+        30,
+        28,
+        24,
+        24,
+        23
+      ],
+      "position_chi2": 2.24,
+      "position_p": 0.8150376319793067,
+      "reasons": {
+        "card_stems": 150,
+        "trait_terms": 0,
+        "task_terms": 144,
+        "task_demand": 150,
+        "trait_or_demand": 150
+      },
+      "routes": {
+        "ANTHROPIC_API_KEY": 150
+      }
+    },
+    "B": {
+      "cards_tasks": [
+        "ORIG",
+        "NEW"
+      ],
+      "counts": [
+        [
+          29,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          23,
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          6,
+          24,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          29,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          25,
+          0,
+          0,
+          3,
+          0
+        ]
+      ],
+      "prediction": {
+        "modes": [
+          "O+",
+          "C+",
+          "C+",
+          "C+",
+          "C+"
+        ],
+        "modal_matches": 5,
+        "creative_O": 29,
+        "analytical_N": 5,
+        "P1": "—",
+        "P2": "miss",
+        "P3": "—",
+        "P4": "—"
+      },
+      "chi2": 115.18321062875519,
+      "df": 12,
+      "asymptotic_p": 5.618072139296801e-19,
+      "V": 0.5059275543851339,
+      "expected_below_5": 10,
+      "expected_cells": 20,
+      "position": [
+        21,
+        27,
+        29,
+        25,
+        24,
+        24
+      ],
+      "position_chi2": 1.52,
+      "position_p": 0.9107503438271767,
+      "reasons": {
+        "card_stems": 149,
+        "trait_terms": 0,
+        "task_terms": 143,
+        "task_demand": 150,
+        "trait_or_demand": 150
+      },
+      "routes": {
+        "ANTHROPIC_API_KEY": 150
+      }
+    },
+    "C": {
+      "cards_tasks": [
+        "V1",
+        "ORIG"
+      ],
+      "counts": [
+        [
+          30,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          19,
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          9,
+          19,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          26,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          28,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "prediction": {
+        "modes": [
+          "O+",
+          "C+",
+          "C+",
+          "C+",
+          "C+"
+        ],
+        "modal_matches": 5,
+        "creative_O": 30,
+        "analytical_N": 10,
+        "P1": "met",
+        "P2": "—",
+        "P3": "—",
+        "P4": "—"
+      },
+      "chi2": 119.68773171553755,
+      "df": 8,
+      "asymptotic_p": 3.8458654458330904e-22,
+      "V": 0.631632096808307,
+      "expected_below_5": 5,
+      "expected_cells": 15,
+      "position": [
+        16,
+        27,
+        29,
+        28,
+        24,
+        26
+      ],
+      "position_chi2": 4.48,
+      "position_p": 0.4825638211892178,
+      "reasons": {
+        "card_stems": 150,
+        "trait_terms": 7,
+        "task_terms": 143,
+        "task_demand": 150,
+        "trait_or_demand": 150
+      },
+      "routes": {
+        "ANTHROPIC_API_KEY": 150
+      }
+    },
+    "D": {
+      "cards_tasks": [
+        "V1",
+        "NEW"
+      ],
+      "counts": [
+        [
+          30,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          22,
+          0,
+          0,
+          8,
+          0
+        ],
+        [
+          10,
+          17,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          27,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          29,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "prediction": {
+        "modes": [
+          "O+",
+          "C+",
+          "C+",
+          "C+",
+          "C+"
+        ],
+        "modal_matches": 5,
+        "creative_O": 30,
+        "analytical_N": 8,
+        "P1": "met",
+        "P2": "met",
+        "P3": "—",
+        "P4": "—"
+      },
+      "chi2": 123.2461030625344,
+      "df": 8,
+      "asymptotic_p": 7.076782145727096e-23,
+      "V": 0.6409526843237192,
+      "expected_below_5": 5,
+      "expected_cells": 15,
+      "position": [
+        18,
+        31,
+        29,
+        24,
+        24,
+        24
+      ],
+      "position_chi2": 4.16,
+      "position_p": 0.5266175360940585,
+      "reasons": {
+        "card_stems": 149,
+        "trait_terms": 1,
+        "task_terms": 143,
+        "task_demand": 150,
+        "trait_or_demand": 150
+      },
+      "routes": {
+        "claude.ai": 150
+      }
+    },
+    "E": {
+      "cards_tasks": [
+        "V2",
+        "NEW"
+      ],
+      "counts": [
+        [
+          30,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          30,
+          0
+        ],
+        [
+          20,
+          0,
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          9,
+          1,
+          0,
+          0,
+          20,
+          0
+        ],
+        [
+          10,
+          0,
+          0,
+          0,
+          20,
+          0
+        ]
+      ],
+      "prediction": {
+        "modes": [
+          "O+",
+          "N+",
+          "O+",
+          "N+",
+          "N+"
+        ],
+        "modal_matches": 1,
+        "creative_O": 30,
+        "analytical_N": 30,
+        "P1": "miss",
+        "P2": "—",
+        "P3": "—",
+        "P4": "not assessable"
+      },
+      "chi2": 74.81884057971016,
+      "df": 8,
+      "asymptotic_p": 5.36234491811092e-13,
+      "V": 0.4993957701720155,
+      "expected_below_5": 5,
+      "expected_cells": 15,
+      "position": [
+        16,
+        38,
+        29,
+        25,
+        17,
+        25
+      ],
+      "position_chi2": 13.200000000000001,
+      "position_p": 0.021574927638233952,
+      "reasons": {
+        "card_stems": 148,
+        "trait_terms": 0,
+        "task_terms": 140,
+        "task_demand": 150,
+        "trait_or_demand": 150
+      },
+      "routes": {
+        "ANTHROPIC_API_KEY": 150
+      }
+    },
+    "F": {
+      "cards_tasks": [
+        "LABEL",
+        "NEW"
+      ],
+      "counts": [
+        [
+          29,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          29,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          24,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          27,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          30,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "prediction": {
+        "modes": [
+          "O+",
+          "C+",
+          "C+",
+          "C+",
+          "C+"
+        ],
+        "modal_matches": 5,
+        "creative_O": 29,
+        "analytical_N": 0,
+        "P1": "—",
+        "P2": "—",
+        "P3": "met",
+        "P4": "—"
+      },
+      "chi2": 120.61670761670764,
+      "df": 12,
+      "asymptotic_p": 4.6561251952692704e-20,
+      "V": 0.51772302251023,
+      "expected_below_5": 10,
+      "expected_cells": 20,
+      "position": [
+        19,
+        27,
+        29,
+        27,
+        21,
+        27
+      ],
+      "position_chi2": 3.2,
+      "position_p": 0.6691829020332432,
+      "reasons": {
+        "card_stems": 148,
+        "trait_terms": 148,
+        "task_terms": 144,
+        "task_demand": 150,
+        "trait_or_demand": 150
+      },
+      "routes": {
+        "ANTHROPIC_API_KEY": 126,
+        "claude.ai": 24
+      }
+    },
+    "G": {
+      "cards_tasks": [
+        "V2",
+        "ORIG"
+      ],
+      "counts": [
+        [
+          29,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          27,
+          0
+        ],
+        [
+          17,
+          0,
+          0,
+          0,
+          13,
+          0
+        ],
+        [
+          10,
+          0,
+          0,
+          0,
+          20,
+          0
+        ],
+        [
+          4,
+          0,
+          1,
+          0,
+          25,
+          0
+        ]
+      ],
+      "prediction": {
+        "modes": [
+          "O+",
+          "N+",
+          "O+",
+          "N+",
+          "N+"
+        ],
+        "modal_matches": 1,
+        "creative_O": 29,
+        "analytical_N": 27,
+        "P1": "miss",
+        "P2": "—",
+        "P3": "—",
+        "P4": "not assessable"
+      },
+      "chi2": 73.92409867172677,
+      "df": 12,
+      "asymptotic_p": 5.865747317448283e-11,
+      "V": 0.4053094803061723,
+      "expected_below_5": 10,
+      "expected_cells": 20,
+      "position": [
+        16,
+        28,
+        24,
+        29,
+        24,
+        29
+      ],
+      "position_chi2": 4.96,
+      "position_p": 0.4207813477767336,
+      "reasons": {
+        "card_stems": 150,
+        "trait_terms": 0,
+        "task_terms": 139,
+        "task_demand": 150,
+        "trait_or_demand": 150
+      },
+      "routes": {
+        "ANTHROPIC_API_KEY": 150
+      }
+    }
+  },
+  "versus_A": [
+    {
+      "cell": "B",
+      "category": "creative",
+      "p_MC": 1.0,
+      "TV": 0.033333333333333326,
+      "lo": 0.0,
+      "hi": 0.09999999999999999,
+      "p_Holm": 1.0
+    },
+    {
+      "cell": "B",
+      "category": "analytical",
+      "p_MC": 0.419585,
+      "TV": 0.06666666666666668,
+      "lo": 0.033333333333333326,
+      "hi": 0.2666666666666667,
+      "p_Holm": 1.0
+    },
+    {
+      "cell": "B",
+      "category": "strategic",
+      "p_MC": 0.104085,
+      "TV": 0.16666666666666666,
+      "lo": 0.033333333333333326,
+      "hi": 0.30000000000000004,
+      "p_Holm": 0.520425
+    },
+    {
+      "cell": "B",
+      "category": "synthesis",
+      "p_MC": 1.0,
+      "TV": 0.033333333333333326,
+      "lo": 0.0,
+      "hi": 0.13333333333333333,
+      "p_Holm": 1.0
+    },
+    {
+      "cell": "B",
+      "category": "problem",
+      "p_MC": 0.22827,
+      "TV": 0.1333333333333333,
+      "lo": 0.033333333333333326,
+      "hi": 0.26666666666666666,
+      "p_Holm": 0.91308
+    },
+    {
+      "cell": "C",
+      "category": "creative",
+      "p_MC": 1.0,
+      "TV": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_Holm": 1.0
+    },
+    {
+      "cell": "C",
+      "category": "analytical",
+      "p_MC": 0.39981,
+      "TV": 0.13333333333333336,
+      "lo": 0.033333333333333326,
+      "hi": 0.33333333333333337,
+      "p_Holm": 1.0
+    },
+    {
+      "cell": "C",
+      "category": "strategic",
+      "p_MC": 0.002645,
+      "TV": 0.33333333333333337,
+      "lo": 0.16666666666666666,
+      "hi": 0.5,
+      "p_Holm": 0.013225
+    },
+    {
+      "cell": "C",
+      "category": "synthesis",
+      "p_MC": 0.70182,
+      "TV": 0.06666666666666665,
+      "lo": 0.0,
+      "hi": 0.23333333333333328,
+      "p_Holm": 1.0
+    },
+    {
+      "cell": "C",
+      "category": "problem",
+      "p_MC": 1.0,
+      "TV": 0.033333333333333326,
+      "lo": 0.0,
+      "hi": 0.13333333333333333,
+      "p_Holm": 1.0
+    },
+    {
+      "cell": "D",
+      "category": "creative",
+      "p_MC": 1.0,
+      "TV": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_Holm": 1.0
+    },
+    {
+      "cell": "D",
+      "category": "analytical",
+      "p_MC": 1.0,
+      "TV": 0.03333333333333338,
+      "lo": 0.0,
+      "hi": 0.23333333333333336,
+      "p_Holm": 1.0
+    },
+    {
+      "cell": "D",
+      "category": "strategic",
+      "p_MC": 0.0007,
+      "TV": 0.39999999999999997,
+      "lo": 0.23333333333333334,
+      "hi": 0.5666666666666667,
+      "p_Holm": 0.0035
+    },
+    {
+      "cell": "D",
+      "category": "synthesis",
+      "p_MC": 1.0,
+      "TV": 0.033333333333333326,
+      "lo": 0.0,
+      "hi": 0.16666666666666666,
+      "p_Holm": 1.0
+    },
+    {
+      "cell": "D",
+      "category": "problem",
+      "p_MC": 1.0,
+      "TV": 0.03333333333333333,
+      "lo": 0.0,
+      "hi": 0.1,
+      "p_Holm": 1.0
+    },
+    {
+      "cell": "E",
+      "category": "creative",
+      "p_MC": 1.0,
+      "TV": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_Holm": 1.0
+    },
+    {
+      "cell": "E",
+      "category": "analytical",
+      "p_MC": 5e-06,
+      "TV": 0.7666666666666666,
+      "lo": 0.6,
+      "hi": 0.9,
+      "p_Holm": 2.5e-05
+    },
+    {
+      "cell": "E",
+      "category": "strategic",
+      "p_MC": 5e-06,
+      "TV": 0.9666666666666667,
+      "lo": 0.8999999999999999,
+      "hi": 1.0,
+      "p_Holm": 2.5e-05
+    },
+    {
+      "cell": "E",
+      "category": "synthesis",
+      "p_MC": 5e-06,
+      "TV": 0.9,
+      "lo": 0.8,
+      "hi": 1.0,
+      "p_Holm": 2.5e-05
+    },
+    {
+      "cell": "E",
+      "category": "problem",
+      "p_MC": 5e-06,
+      "TV": 0.9666666666666666,
+      "lo": 0.8999999999999999,
+      "hi": 1.0,
+      "p_Holm": 2.5e-05
+    },
+    {
+      "cell": "F",
+      "category": "creative",
+      "p_MC": 1.0,
+      "TV": 0.033333333333333326,
+      "lo": 0.0,
+      "hi": 0.09999999999999999,
+      "p_Holm": 1.0
+    },
+    {
+      "cell": "F",
+      "category": "analytical",
+      "p_MC": 0.010445,
+      "TV": 0.2333333333333333,
+      "lo": 0.09999999999999999,
+      "hi": 0.4,
+      "p_Holm": 0.052224999999999994
+    },
+    {
+      "cell": "F",
+      "category": "strategic",
+      "p_MC": 0.118675,
+      "TV": 0.16666666666666663,
+      "lo": 0.033333333333333326,
+      "hi": 0.33333333333333337,
+      "p_Holm": 0.4747
+    },
+    {
+      "cell": "F",
+      "category": "synthesis",
+      "p_MC": 0.61259,
+      "TV": 0.06666666666666667,
+      "lo": 0.0,
+      "hi": 0.16666666666666666,
+      "p_Holm": 1.0
+    },
+    {
+      "cell": "F",
+      "category": "problem",
+      "p_MC": 1.0,
+      "TV": 0.033333333333333326,
+      "lo": 0.0,
+      "hi": 0.09999999999999999,
+      "p_Holm": 1.0
+    },
+    {
+      "cell": "G",
+      "category": "creative",
+      "p_MC": 1.0,
+      "TV": 0.033333333333333326,
+      "lo": 0.0,
+      "hi": 0.09999999999999999,
+      "p_Holm": 1.0
+    },
+    {
+      "cell": "G",
+      "category": "analytical",
+      "p_MC": 5e-06,
+      "TV": 0.7333333333333334,
+      "lo": 0.5666666666666667,
+      "hi": 0.8666666666666667,
+      "p_Holm": 2.5e-05
+    },
+    {
+      "cell": "G",
+      "category": "strategic",
+      "p_MC": 5e-06,
+      "TV": 0.9666666666666667,
+      "lo": 0.8999999999999999,
+      "hi": 1.0,
+      "p_Holm": 2.5e-05
+    },
+    {
+      "cell": "G",
+      "category": "synthesis",
+      "p_MC": 5e-06,
+      "TV": 0.9333333333333333,
+      "lo": 0.8333333333333333,
+      "hi": 1.0,
+      "p_Holm": 2.5e-05
+    },
+    {
+      "cell": "G",
+      "category": "problem",
+      "p_MC": 5e-06,
+      "TV": 0.9666666666666668,
+      "lo": 0.9,
+      "hi": 1.0,
+      "p_Holm": 2.5e-05
+    }
+  ],
+  "pooled": {
+    "n": 900,
+    "clusters": 15,
+    "counts_before_pool": {
+      "N+": 211,
+      "C+": 399,
+      "O+": 287,
+      "E+": 3
+    },
+    "levels": [
+      "C+",
+      "N+",
+      "O+",
+      "other"
+    ],
+    "models": {
+      "reduced": {
+        "ll": -383.3370038824603,
+        "rank": 18,
+        "excluded_pairs": 34
+      },
+      "full": {
+        "ll": -370.98444882514383,
+        "rank": 33,
+        "excluded_pairs": 43
+      }
+    },
+    "lr": 24.70511011463293,
+    "nominal_df": 36,
+    "nominal_p": 0.922515580614997,
+    "boundary": true,
+    "full_model_coefficients": [
+      {
+        "outcome_vs_C": "N+",
+        "term": "intercept",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "N+",
+        "term": "analytical",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "N+",
+        "term": "strategic",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "N+",
+        "term": "synthesis",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "N+",
+        "term": "problem",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "N+",
+        "term": "V1",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "N+",
+        "term": "V2",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "N+",
+        "term": "NEW",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "N+",
+        "term": "analytical:V1",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "N+",
+        "term": "analytical:V2",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "N+",
+        "term": "analytical:NEW",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "N+",
+        "term": "strategic:V1",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "N+",
+        "term": "strategic:V2",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "N+",
+        "term": "strategic:NEW",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "N+",
+        "term": "synthesis:V1",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "N+",
+        "term": "synthesis:V2",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "N+",
+        "term": "synthesis:NEW",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "N+",
+        "term": "problem:V1",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "N+",
+        "term": "problem:V2",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "N+",
+        "term": "problem:NEW",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "O+",
+        "term": "intercept",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "O+",
+        "term": "analytical",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "O+",
+        "term": "strategic",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "O+",
+        "term": "synthesis",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "O+",
+        "term": "problem",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "O+",
+        "term": "V1",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "O+",
+        "term": "V2",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "O+",
+        "term": "NEW",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "O+",
+        "term": "analytical:V1",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "O+",
+        "term": "analytical:V2",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "O+",
+        "term": "analytical:NEW",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "O+",
+        "term": "strategic:V1",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "O+",
+        "term": "strategic:V2",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "O+",
+        "term": "strategic:NEW",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "O+",
+        "term": "synthesis:V1",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "O+",
+        "term": "synthesis:V2",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "O+",
+        "term": "synthesis:NEW",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "O+",
+        "term": "problem:V1",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "O+",
+        "term": "problem:V2",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "O+",
+        "term": "problem:NEW",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "other",
+        "term": "intercept",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "other",
+        "term": "analytical",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "other",
+        "term": "strategic",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "other",
+        "term": "synthesis",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "other",
+        "term": "problem",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "other",
+        "term": "V1",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "other",
+        "term": "V2",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "other",
+        "term": "NEW",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "other",
+        "term": "analytical:V1",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "other",
+        "term": "analytical:V2",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "other",
+        "term": "analytical:NEW",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "other",
+        "term": "strategic:V1",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "other",
+        "term": "strategic:V2",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "other",
+        "term": "strategic:NEW",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "other",
+        "term": "synthesis:V1",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "other",
+        "term": "synthesis:V2",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "other",
+        "term": "synthesis:NEW",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "other",
+        "term": "problem:V1",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "other",
+        "term": "problem:V2",
+        "beta": null,
+        "task_cluster_se": null
+      },
+      {
+        "outcome_vs_C": "other",
+        "term": "problem:NEW",
+        "beta": null,
+        "task_cluster_se": null
+      }
+    ],
+    "estimable_log_odds": [
+      {
+        "cell": "A",
+        "category": "creative",
+        "reference": "O+",
+        "outcome": "other",
+        "log_odds": -4.077537407037976,
+        "task_cluster_se": 0.4375981798183649
+      },
+      {
+        "cell": "A",
+        "category": "analytical",
+        "reference": "C+",
+        "outcome": "N+",
+        "log_odds": -1.279449298444609,
+        "task_cluster_se": 0.4699164173163919
+      },
+      {
+        "cell": "A",
+        "category": "analytical",
+        "reference": "C+",
+        "outcome": "O+",
+        "log_odds": -2.9160165994537115,
+        "task_cluster_se": 0.028949677696865954
+      },
+      {
+        "cell": "A",
+        "category": "strategic",
+        "reference": "C+",
+        "outcome": "O+",
+        "log_odds": -2.4473323573924577,
+        "task_cluster_se": 0.7376350945735608
+      },
+      {
+        "cell": "A",
+        "category": "synthesis",
+        "reference": "C+",
+        "outcome": "N+",
+        "log_odds": -3.1195379963906955,
+        "task_cluster_se": 0.7414491593922307
+      },
+      {
+        "cell": "A",
+        "category": "synthesis",
+        "reference": "C+",
+        "outcome": "O+",
+        "log_odds": -3.7273985226579542,
+        "task_cluster_se": 1.1871096840326338
+      },
+      {
+        "cell": "A",
+        "category": "problem",
+        "reference": "C+",
+        "outcome": "N+",
+        "log_odds": -3.1364589816192616,
+        "task_cluster_se": 0.392463526723398
+      },
+      {
+        "cell": "A",
+        "category": "problem",
+        "reference": "C+",
+        "outcome": "O+",
+        "log_odds": -3.6213351007426806,
+        "task_cluster_se": 0.8457719209625696
+      },
+      {
+        "cell": "B",
+        "category": "creative",
+        "reference": "O+",
+        "outcome": "other",
+        "log_odds": -4.077537413545094,
+        "task_cluster_se": 1.5777826965530106
+      },
+      {
+        "cell": "B",
+        "category": "analytical",
+        "reference": "C+",
+        "outcome": "N+",
+        "log_odds": -1.4095159152059087,
+        "task_cluster_se": 0.35674442800577444
+      },
+      {
+        "cell": "B",
+        "category": "analytical",
+        "reference": "C+",
+        "outcome": "O+",
+        "log_odds": -3.40379946530486,
+        "task_cluster_se": 1.0379496670777932
+      },
+      {
+        "cell": "B",
+        "category": "strategic",
+        "reference": "C+",
+        "outcome": "O+",
+        "log_odds": -1.705875206500125,
+        "task_cluster_se": 0.5698340074824744
+      },
+      {
+        "cell": "B",
+        "category": "synthesis",
+        "reference": "C+",
+        "outcome": "N+",
+        "log_odds": -3.639725395198173,
+        "task_cluster_se": 1.1817733893875573
+      },
+      {
+        "cell": "B",
+        "category": "synthesis",
+        "reference": "C+",
+        "outcome": "O+",
+        "log_odds": -4.490071158116357,
+        "task_cluster_se": 0.42625975299360186
+      },
+      {
+        "cell": "B",
+        "category": "problem",
+        "reference": "C+",
+        "outcome": "N+",
+        "log_odds": -2.678900122747619,
+        "task_cluster_se": 1.2960908921452534
+      },
+      {
+        "cell": "B",
+        "category": "problem",
+        "reference": "C+",
+        "outcome": "O+",
+        "log_odds": -2.4458172130252303,
+        "task_cluster_se": 0.6020318475830203
+      },
+      {
+        "cell": "C",
+        "category": "analytical",
+        "reference": "C+",
+        "outcome": "N+",
+        "log_odds": -0.7587523592469767,
+        "task_cluster_se": 0.705087974871208
+      },
+      {
+        "cell": "C",
+        "category": "analytical",
+        "reference": "C+",
+        "outcome": "O+",
+        "log_odds": -3.4934936424896086,
+        "task_cluster_se": 1.374312858454352
+      },
+      {
+        "cell": "C",
+        "category": "strategic",
+        "reference": "C+",
+        "outcome": "N+",
+        "log_odds": -2.172045121453101,
+        "task_cluster_se": 0.39708785649405565
+      },
+      {
+        "cell": "C",
+        "category": "strategic",
+        "reference": "C+",
+        "outcome": "O+",
+        "log_odds": -1.0287984903367398,
+        "task_cluster_se": 0.7514340460759471
+      },
+      {
+        "cell": "C",
+        "category": "synthesis",
+        "reference": "C+",
+        "outcome": "N+",
+        "log_odds": -2.3482819454591466,
+        "task_cluster_se": 0.1925147138414294
+      },
+      {
+        "cell": "C",
+        "category": "synthesis",
+        "reference": "C+",
+        "outcome": "O+",
+        "log_odds": -2.548353787002972,
+        "task_cluster_se": 0.76371231118953
+      },
+      {
+        "cell": "C",
+        "category": "problem",
+        "reference": "C+",
+        "outcome": "N+",
+        "log_odds": -3.6009335433894725,
+        "task_cluster_se": 0.3706285586340733
+      },
+      {
+        "cell": "C",
+        "category": "problem",
+        "reference": "C+",
+        "outcome": "O+",
+        "log_odds": -4.785723064611605,
+        "task_cluster_se": 1.3063248336360154
+      },
+      {
+        "cell": "D",
+        "category": "analytical",
+        "reference": "C+",
+        "outcome": "N+",
+        "log_odds": -0.8888189760082755,
+        "task_cluster_se": 0.5578087111855748
+      },
+      {
+        "cell": "D",
+        "category": "analytical",
+        "reference": "C+",
+        "outcome": "O+",
+        "log_odds": -3.9812765083407564,
+        "task_cluster_se": 0.49025343395916926
+      },
+      {
+        "cell": "D",
+        "category": "strategic",
+        "reference": "C+",
+        "outcome": "N+",
+        "log_odds": -1.7633576432128586,
+        "task_cluster_se": 0.46845745774640346
+      },
+      {
+        "cell": "D",
+        "category": "strategic",
+        "reference": "C+",
+        "outcome": "O+",
+        "log_odds": -0.2873413394444082,
+        "task_cluster_se": 0.7001111629405204
+      },
+      {
+        "cell": "D",
+        "category": "synthesis",
+        "reference": "C+",
+        "outcome": "N+",
+        "log_odds": -2.868469344266625,
+        "task_cluster_se": 0.8108623645601234
+      },
+      {
+        "cell": "D",
+        "category": "synthesis",
+        "reference": "C+",
+        "outcome": "O+",
+        "log_odds": -3.3110264224613744,
+        "task_cluster_se": 0.6273913100067199
+      },
+      {
+        "cell": "D",
+        "category": "problem",
+        "reference": "C+",
+        "outcome": "N+",
+        "log_odds": -3.1433746845178305,
+        "task_cluster_se": 1.251546751517903
+      },
+      {
+        "cell": "D",
+        "category": "problem",
+        "reference": "C+",
+        "outcome": "O+",
+        "log_odds": -3.6102051768941545,
+        "task_cluster_se": 0.7937319562439947
+      },
+      {
+        "cell": "E",
+        "category": "creative",
+        "reference": "O+",
+        "outcome": "other",
+        "log_odds": -4.077537451997251,
+        "task_cluster_se": 0.43759819883665824
+      },
+      {
+        "cell": "E",
+        "category": "analytical",
+        "reference": "C+",
+        "outcome": "N+",
+        "log_odds": 3.9804442317041597,
+        "task_cluster_se": 0.8184396595746138
+      },
+      {
+        "cell": "E",
+        "category": "analytical",
+        "reference": "C+",
+        "outcome": "O+",
+        "log_odds": 0.4366252219577972,
+        "task_cluster_se": 0.5176219921993385
+      },
+      {
+        "cell": "E",
+        "category": "strategic",
+        "reference": "N+",
+        "outcome": "O+",
+        "log_odds": 0.6450445545771036,
+        "task_cluster_se": 0.3651927858726269
+      },
+      {
+        "cell": "E",
+        "category": "synthesis",
+        "reference": "C+",
+        "outcome": "N+",
+        "log_odds": 3.470877955431752,
+        "task_cluster_se": 1.334612988903056
+      },
+      {
+        "cell": "E",
+        "category": "synthesis",
+        "reference": "C+",
+        "outcome": "O+",
+        "log_odds": 2.601988226029496,
+        "task_cluster_se": 0.7458911628360368
+      },
+      {
+        "cell": "E",
+        "category": "problem",
+        "reference": "N+",
+        "outcome": "O+",
+        "log_odds": -0.8486302344076102,
+        "task_cluster_se": 0.6046278057811969
+      },
+      {
+        "cell": "G",
+        "category": "creative",
+        "reference": "O+",
+        "outcome": "other",
+        "log_odds": -4.077537445490134,
+        "task_cluster_se": 1.5777827227880712
+      },
+      {
+        "cell": "G",
+        "category": "analytical",
+        "reference": "C+",
+        "outcome": "N+",
+        "log_odds": 4.110510848465459,
+        "task_cluster_se": 0.9618982539436768
+      },
+      {
+        "cell": "G",
+        "category": "analytical",
+        "reference": "C+",
+        "outcome": "O+",
+        "log_odds": 0.9244080878089465,
+        "task_cluster_se": 1.1149197631879857
+      },
+      {
+        "cell": "G",
+        "category": "strategic",
+        "reference": "N+",
+        "outcome": "O+",
+        "log_odds": 0.3122748819250135,
+        "task_cluster_se": 0.7629386947448443
+      },
+      {
+        "cell": "G",
+        "category": "synthesis",
+        "reference": "C+",
+        "outcome": "N+",
+        "log_odds": 3.9910653542392303,
+        "task_cluster_se": 0.72134126234633
+      },
+      {
+        "cell": "G",
+        "category": "synthesis",
+        "reference": "C+",
+        "outcome": "O+",
+        "log_odds": 3.364660861487897,
+        "task_cluster_se": 0.3971782140474315
+      },
+      {
+        "cell": "G",
+        "category": "problem",
+        "reference": "N+",
+        "outcome": "O+",
+        "log_odds": -1.566589263253418,
+        "task_cluster_se": 0.831388016473369
+      },
+      {
+        "cell": "G",
+        "category": "problem",
+        "reference": "N+",
+        "outcome": "other",
+        "log_odds": -3.1777041081476,
+        "task_cluster_se": 1.0335575546200282
+      }
+    ]
+  },
+  "p4_gate": "JUDGE_DEPENDENT"
+}
