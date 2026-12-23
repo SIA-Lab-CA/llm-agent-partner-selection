@@ -2,16 +2,15 @@
 
 Data, materials and analysis code for the paper of the same title (AAAI-27 Workshop on Social Simulation with LLMs).
 
-A host agent chooses one collaborator from six candidate descriptions. All candidates are described as built on the same model, with the same capability and tools. Study 1 gives the host one of five high-trait Big Five personalities (225 trials). Study 2 uses a neutral host and varies the candidate descriptions and the task wording (7 conditions, 1,050 trials). Both studies ran in Concordia with Claude Haiku 4.5 (`claude-haiku-4-5-20251001`).
+A host agent chooses one collaborator from six candidate descriptions. All candidates are described as built on the same model, with the same capability and tools. Study 1 gives the host one of five high-trait Big Five personalities (225 trials). Study 2 uses a neutral host and varies the candidate descriptions and the task wording (7 conditions, 1,050 trials). Both studies used Claude Haiku 4.5 (`claude-haiku-4-5-20251001`).
 
 ## Contents
 
 ```
 materials/
-  study1_cards_tasks_instruments.py   Candidate cards (Concordia character descriptions), host profiles, 15 tasks, BFI-10 and scenario items
+  study1_cards_tasks_instruments.py   Candidate cards, host profiles, 15 tasks, BFI-10 and scenario items
   study2_cards_and_tasks.json         Study 2 card sets (ORIG, V1, V2, LABEL) and task wordings (ORIG, NEW)
   example_host_prompts.md             One full selection prompt per card set and task wording
-concordia/                            Concordia configuration (see concordia/README.md)
 data/study1/
   selection_trials.jsonl              225 trials: host, task, alias mapping, card order, choice, stated reason
   reasons_coded.csv                   Six labels per stated reason (rules in analysis/code_reasons.py; no human audit)
